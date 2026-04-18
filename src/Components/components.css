@@ -1,0 +1,121 @@
+/* Title */
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Input section */
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-container input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Buttons */
+
+button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #4c4c50;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #1d1d1e;
+}
+
+/* Delete button */
+
+.delete-btn {
+  background: #ef4444;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Filter buttons */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  transition: 0.2s ease;
+}
+
+/* Todo list */
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 6px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Task text spacing */
+
+.task-text {
+  flex: 1;
+}
+
+/* Stats section */
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #434242;
+}
+
+.filters button.active-filter {
+  background: #202023;
+  transform: scale(1.05);
+}
+
+li:hover {
+  background: #ebecf5;
+  border-radius: 6px;
+}
+
+.completed-task .task-text {
+  text-decoration: line-through;
+  color: #434242;
+}
+
+li button {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.clear-btn {
+  padding: 2px 8px;
+  font-size: 12px;
+  border: none;
+  line-height: 1;  
+  height: 20px; /* important */
+}
